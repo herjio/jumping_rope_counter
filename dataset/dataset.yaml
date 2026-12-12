@@ -1,0 +1,27 @@
+flip_idx:
+- 0
+- 2
+- 1
+- 4
+- 3
+- 6
+- 5
+- 8
+- 7
+- 10
+- 9
+- 12
+- 11
+- 14
+- 13
+- 16
+- 15
+kpt_shape:
+- 17
+- 3
+names:
+- person
+nc: 1
+path: /Users/habdirashid/Apps/Ai/obj_detection/dataset
+train: train/images
+val: val/images

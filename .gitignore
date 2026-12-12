@@ -6,3 +6,29 @@
 *.wmv
 *.flv
 *.webm
+
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+
+# Model weights / large files
+*.pt
+*.pth
+*.h5
+*.onnx
+
+
+# Dataset / image frames
+dataset/
+data/
+images/
+frames/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
